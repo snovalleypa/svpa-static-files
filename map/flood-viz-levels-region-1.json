@@ -1,0 +1,37 @@
+{
+  "levels": [
+    {
+      "key": "minor",
+      "label": {
+        "en": "Minor",
+        "es": "Menor"
+      },
+      "cfs": 20000,
+      "file": "region-1/FloodExtent_20000CFS_fixed_simplified.geojson",
+      "roadClosuresFile": "region-1/RoadClosures_20000CFS.geojson",
+      "feet": 53.69
+    },
+    {
+      "key": "moderate",
+      "label": {
+        "en": "Moderate",
+        "es": "Moderada"
+      },
+      "cfs": 32200,
+      "file": "region-1/FloodExtent_32200CFS_fixed_simplified.geojson",
+      "roadClosuresFile": "region-1/RoadClosures_32200CFS.geojson",
+      "feet": 57.82
+    },
+    {
+      "key": "major",
+      "label": {
+        "en": "Major",
+        "es": "Mayor"
+      },
+      "cfs": 42500,
+      "file": "region-1/FloodExtent_42500CFS_fixed_simplified.geojson",
+      "roadClosuresFile": "region-1/RoadClosures_42500CFS.geojson",
+      "feet": 58.56
+    }
+  ]
+}

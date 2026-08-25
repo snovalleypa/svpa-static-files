@@ -1,4 +1,5 @@
 {
+  "modelBoundaryFile": "region-1/ModelBoundary_region_1.geojson",
   "levels": [
     {
       "key": "minor",

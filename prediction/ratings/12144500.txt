@@ -1,7 +1,7 @@
 # //UNITED STATES GEOLOGICAL SURVEY       http://water.usgs.gov/
 # //NATIONAL WATER INFORMATION SYSTEM     http://water.usgs.gov/data.html
 # //DATA ARE PROVISIONAL AND SUBJECT TO CHANGE UNTIL PUBLISHED BY USGS
-# //RETRIEVED: 2026-10-06 00:05:02
+# //RETRIEVED: 2026-12-04 22:50:01
 # //WARNING
 # //WARNING The stage-discharge rating provided in this file should be
 # //WARNING considered provisional and subject to change. Stage-discharge
@@ -16,7 +16,7 @@
 # //STATION NAME="SNOQUALMIE RIVER NEAR SNOQUALMIE, WA"
 # //LABEL="Discharge (ft^3/s)"
 # //PARAMETER CODE="00060"
-# //RATING SHIFTED="20261006000502 PST"
+# //RATING SHIFTED="20261204225001 PST"
 # //RATING ID="10.0" TYPE="STGQ" NAME="stage-discharge" AGING=????
 # //RATING REMARKS="Approved by JBG on 5/4/2022.  Rating 10.0 was developed after high flow measurements (QMs 409, 410, and 429) confirmed a small fill shift above a stage of 12.00 ft. "
 # //RATING EXPANSION="logarithmic"

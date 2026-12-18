@@ -1,7 +1,7 @@
 # //UNITED STATES GEOLOGICAL SURVEY       http://water.usgs.gov/
 # //NATIONAL WATER INFORMATION SYSTEM     http://water.usgs.gov/data.html
 # //DATA ARE PROVISIONAL AND SUBJECT TO CHANGE UNTIL PUBLISHED BY USGS
-# //RETRIEVED: 2026-10-20 15:50:01
+# //RETRIEVED: 2026-10-20 20:00:02
 # //WARNING
 # //WARNING The stage-discharge rating provided in this file should be
 # //WARNING considered provisional and subject to change. Stage-discharge
@@ -16,7 +16,7 @@
 # //STATION NAME="MIDDLE FORK SNOQUALMIE RIVER NEAR TANNER, WA"
 # //LABEL="Discharge (ft^3/s)"
 # //PARAMETER CODE="00060"
-# //RATING SHIFTED="20261020155001 PST"
+# //RATING SHIFTED="20261020200002 PST"
 # //RATING ID="6.0" TYPE="STGQ" NAME="stage-discharge" AGING=????
 # //RATING REMARKS="Rating based on QMs 329-372 and all QMs>5000 cfs since 1995. Ratign approved by JBG on 8/26/2022"
 # //RATING EXPANSION="logarithmic"
@@ -27,7 +27,7 @@
 # //RATING_DATETIME BEGIN=20220316154500 BZONE=-08:00 END=-------------- EZONE=--- AGING=1
 # //RATING_DATETIME COMMENT="Rating 6.0 begins"
 # //SHIFT_PREV BEGIN="20261006071501" BZONE="-08:00" END="--------------" EZONE="---"
-# //SHIFT_PREV STAGE1="8.00" SHIFT1="0.00" STAGE2="10.00" SHIFT2="0.00" STAGE3="12.00" SHIFT3="0.00"
+# //SHIFT_PREV STAGE1="1.00" SHIFT1="0.00" STAGE2="3.50" SHIFT2="0.00" STAGE3="7.12" SHIFT3="0.00"
 # //SHIFT_PREV COMMENT="Start new CRP period."
 # //SHIFT_NEXT BEGIN="--------------" BZONE="---" END="--------------" EZONE="---"
 # //SHIFT_NEXT STAGE1="---" SHIFT1="---" STAGE2="---" SHIFT2="---" STAGE3="---" SHIFT3="---"

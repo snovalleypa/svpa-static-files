@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-06-07",
+  "generated": "2026-12-18",
   "source": "notebooks/svpa-forecast-regression.ipynb",
   "description": "Linear-regression predictions of SVPA gauge stage from NWRFC-forecast USGS predictor gauges, with Gaussian flood-probability factors. Includes gauges with fit R^2 > 0.9.",
   "method": {
     "heightPrediction": "predicted_stage = regression.slope * predictor_stage + regression.intercept",
     "floodProbability": "P(stage >= redStage) = normalCdf((predicted_stage - floodProbability.redStage) / floodProbability.residualSigma)",
     "validity": "Apply only when predictor_stage >= validRange.minPredictorStage; below that is extrapolation beyond observed data.",
-    "floodProbabilityThresholds": "floodProbability.p50/p90/p99 are the predictor_stage values at which P(stage >= redStage) = 0.50/0.90/0.99."
+    "floodProbabilityThresholds": "floodProbability.p10/p50/p90/p99 are the predictor_stage values at which P(stage >= redStage) = 0.10/0.50/0.90/0.99.",
+    "floodProbabilityFlow": "floodProbability.flow.p10/p50/p90/p99 are those same thresholds expressed as predictor discharge (CFS), converted via the official USGS stage-discharge rating table for the predictor gauge. null means the threshold is outside the rating range."
   },
   "predictors": {
     "12149000": {
@@ -27,7 +28,7 @@
     {
       "gaugeId": "SVPA-36",
       "name": "Neal Road",
-      "redStage": 74.12,
+      "redStage": 80.51,
       "predictor": {
         "floodzillaId": "USGS-38",
         "usgsSiteId": "12144500",
@@ -36,14 +37,21 @@
       },
       "regression": {
         "slope": 1.2184,
-        "intercept": 61.4783
+        "intercept": 67.8683
       },
       "floodProbability": {
-        "redStage": 74.12,
+        "redStage": 80.51,
         "residualSigma": 0.6485,
+        "p10": 9.69,
         "p50": 10.38,
         "p90": 11.06,
-        "p99": 11.61
+        "p99": 11.61,
+        "flow": {
+          "p10": 9394.6,
+          "p50": 10984.5,
+          "p90": 12680.0,
+          "p99": 14145.5
+        }
       },
       "validRange": {
         "minPredictorStage": 11.08,
@@ -65,23 +73,30 @@
         "name": "Falls"
       },
       "regression": {
-        "slope": 0.9015,
-        "intercept": 64.898
+        "slope": 0.852,
+        "intercept": 66.2589
       },
       "floodProbability": {
         "redStage": 75.85,
-        "residualSigma": 0.4407,
-        "p50": 12.15,
-        "p90": 12.77,
-        "p99": 13.29
+        "residualSigma": 0.376,
+        "p10": 10.69,
+        "p50": 11.26,
+        "p90": 11.82,
+        "p99": 12.28,
+        "flow": {
+          "p10": 11741.5,
+          "p50": 13203.1,
+          "p90": 14727.3,
+          "p99": 16045.2
+        }
       },
       "validRange": {
         "minPredictorStage": 11.69,
         "maxPredictorStage": 19.95
       },
       "fit": {
-        "r2": 0.9578,
-        "n": 22
+        "r2": 0.966,
+        "n": 21
       }
     },
     {
@@ -95,23 +110,30 @@
         "name": "Carnation"
       },
       "regression": {
-        "slope": 0.9925,
-        "intercept": 16.0117
+        "slope": 1.0004,
+        "intercept": 15.9637
       },
       "floodProbability": {
         "redStage": 66.51,
-        "residualSigma": 0.2412,
-        "p50": 50.88,
-        "p90": 51.19,
-        "p99": 51.44
+        "residualSigma": 0.3043,
+        "p10": 50.14,
+        "p50": 50.53,
+        "p90": 50.92,
+        "p99": 51.23,
+        "flow": {
+          "p10": 11404.4,
+          "p50": 12232.9,
+          "p90": 13074.9,
+          "p99": 13753.6
+        }
       },
       "validRange": {
         "minPredictorStage": 51.28,
         "maxPredictorStage": 58.73
       },
       "fit": {
-        "r2": 0.9894,
-        "n": 25
+        "r2": 0.9838,
+        "n": 24
       }
     },
     {
@@ -131,9 +153,16 @@
       "floodProbability": {
         "redStage": 68.43,
         "residualSigma": 0.5356,
+        "p10": 53.01,
         "p50": 53.7,
         "p90": 54.38,
-        "p99": 54.94
+        "p99": 54.94,
+        "flow": {
+          "p10": 17800.7,
+          "p50": 19433.7,
+          "p90": 21075.7,
+          "p99": 22451.3
+        }
       },
       "validRange": {
         "minPredictorStage": 51.5,
@@ -147,7 +176,7 @@
     {
       "gaugeId": "SVPA-19",
       "name": "Stuart Landing",
-      "redStage": 43.94,
+      "redStage": 49.97,
       "predictor": {
         "floodzillaId": "USGS-22",
         "usgsSiteId": "12149000",
@@ -156,14 +185,21 @@
       },
       "regression": {
         "slope": 0.8199,
-        "intercept": 1.2509
+        "intercept": 6.7709
       },
       "floodProbability": {
-        "redStage": 43.94,
+        "redStage": 49.97,
         "residualSigma": 0.4978,
-        "p50": 52.07,
-        "p90": 52.85,
-        "p99": 53.48
+        "p10": 51.91,
+        "p50": 52.69,
+        "p90": 53.47,
+        "p99": 54.1,
+        "flow": {
+          "p10": 15270.2,
+          "p50": 17055.1,
+          "p90": 18885.6,
+          "p99": 20395.8
+        }
       },
       "validRange": {
         "minPredictorStage": 53.59,
@@ -177,7 +213,7 @@
     {
       "gaugeId": "SVPA-15",
       "name": "124th East",
-      "redStage": 42.91,
+      "redStage": 42.96,
       "predictor": {
         "floodzillaId": "USGS-22",
         "usgsSiteId": "12149000",
@@ -189,11 +225,18 @@
         "intercept": -18.9246
       },
       "floodProbability": {
-        "redStage": 42.91,
+        "redStage": 42.96,
         "residualSigma": 0.8916,
-        "p50": 53.62,
-        "p90": 54.61,
-        "p99": 55.42
+        "p10": 52.67,
+        "p50": 53.66,
+        "p90": 54.65,
+        "p99": 55.46,
+        "flow": {
+          "p10": 17008.8,
+          "p50": 19338.2,
+          "p90": 21736.4,
+          "p99": 23746.9
+        }
       },
       "validRange": {
         "minPredictorStage": 51.5,
@@ -207,7 +250,7 @@
     {
       "gaugeId": "SVPA-15B",
       "name": "124th West",
-      "redStage": 45.25,
+      "redStage": 45.05,
       "predictor": {
         "floodzillaId": "USGS-22",
         "usgsSiteId": "12149000",
@@ -215,23 +258,30 @@
         "name": "Carnation"
       },
       "regression": {
-        "slope": 1.0056,
-        "intercept": -9.3327
+        "slope": 1.0239,
+        "intercept": -10.3705
       },
       "floodProbability": {
-        "redStage": 45.25,
-        "residualSigma": 0.4945,
-        "p50": 54.28,
-        "p90": 54.91,
-        "p99": 55.42
+        "redStage": 45.05,
+        "residualSigma": 0.508,
+        "p10": 53.49,
+        "p50": 54.13,
+        "p90": 54.77,
+        "p99": 55.28,
+        "flow": {
+          "p10": 18933.1,
+          "p50": 20468.4,
+          "p90": 22031.6,
+          "p99": 23296.5
+        }
       },
       "validRange": {
         "minPredictorStage": 51.63,
         "maxPredictorStage": 60.76
       },
       "fit": {
-        "r2": 0.9689,
-        "n": 18
+        "r2": 0.9692,
+        "n": 19
       }
     },
     {
@@ -251,9 +301,16 @@
       "floodProbability": {
         "redStage": 36.22,
         "residualSigma": 0.9833,
+        "p10": 47.97,
         "p50": 49.06,
         "p90": 50.15,
-        "p99": 51.04
+        "p99": 51.04,
+        "flow": {
+          "p10": 5918.6,
+          "p50": 8635.5,
+          "p90": 11425.5,
+          "p99": 13336.6
+        }
       },
       "validRange": {
         "minPredictorStage": 51.28,
